@@ -54,7 +54,7 @@ venv\Scripts\activate
 # Install required packages (see notebook requirements)
 pip install -r requirements.txt
 
-# Open a notebook, e.g.,
+# Open a notebook, e.g.
 jupyter notebook Hybrid/hybrid_Approach_Code.ipynb
 `
 
